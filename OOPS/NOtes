@@ -1,0 +1,7 @@
+class- named group of function and properties.(template of object(instance of class))
+object- states(value from its datatype),identity() and behaviour
+.operator links reference variable with name of instance variable(variables inside the objects)(student1.rollno)
+Student student1; ->ref variable in stack
+new->Dynamically allots memory at run time and return reference variable to it
+Constructor -> Special function that runs when you create an object and it allocates some variable
+this-> used to automatically place kunal,rahulto objects variable.(set)
